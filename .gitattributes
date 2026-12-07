@@ -1,6 +1,6 @@
-# Forçar os ficheiros .lua a serem detetados como código normal (e não bibliotecas)
-Source Code/*.lua linguist-vendored=false
-Source Code/*.lua linguist-detectable=true
+# Aplicar a todos os ficheiros .lua no repositório (evita problemas com espaços no nome da pasta)
+*.lua linguist-vendored=false
+*.lua linguist-detectable=true
 
-# Ignorar o ficheiro HTML na contagem de linguagens
+# Ignorar o ficheiro HTML
 index.html linguist-detectable=false
