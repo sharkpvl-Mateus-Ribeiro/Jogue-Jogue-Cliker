@@ -2,7 +2,7 @@
 -- ESTADO DO JOGO
 -- ============================
 estado = "loading"
-
+--a
 -- Loading
 x1 = 0
 x2 = 786
