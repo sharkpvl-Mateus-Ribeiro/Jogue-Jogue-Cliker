@@ -1,4 +1,5 @@
-*.lua linguist-detectable=true
+
 *.lua linguist-vendored=false
+*.lua linguist-detectable=true
 *.lua linguist-language=Lua
 index.html linguist-detectable=false
