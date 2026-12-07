@@ -1,6 +1,4 @@
-# Aplicar a todos os ficheiros .lua no repositório (evita problemas com espaços no nome da pasta)
-*.lua linguist-vendored=false
 *.lua linguist-detectable=true
-
-# Ignorar o ficheiro HTML
+*.lua linguist-vendored=false
+*.lua linguist-language=Lua
 index.html linguist-detectable=false
